@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Account and Data Deletion Request | Brand Peoples</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request account and personal data deletion for Brand Peoples mobile application (com.bp.brandpeoples_mobile). Learn about what data is deleted, retention policies, and timelines.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://brandpeoples.com/delete-account">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --danger: #dc2626;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 0;
+      margin: 0;
+    }
+
+    header {
+      background: #000000;
+      color: #ffffff;
+      padding: 1.25rem 2rem;
+      border-bottom: 1px solid #222;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand-logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand-badge {
+      font-size: 0.75rem;
+      background: #2563eb;
+      color: #ffffff;
+      padding: 0.2rem 0.5rem;
+      border-radius: 9999px;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 2.5rem auto;
+      padding: 0 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      font-size: 1.875rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+      line-height: 1.25;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .app-info-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 2rem;
+      font-size: 0.925rem;
+    }
+
+    .app-info-box strong {
+      color: #1e40af;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin: 1.75rem 0 0.75rem 0;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul, ol {
+      margin-left: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.25rem 0;
+      font-size: 0.95rem;
+    }
+
+    .data-table th, .data-table td {
+      border: 1px solid var(--border);
+      padding: 0.75rem 1rem;
+      text-align: left;
+    }
+
+    .data-table th {
+      background: #f1f5f9;
+      font-weight: 600;
+    }
+
+    .badge-deleted {
+      display: inline-block;
+      background: #fee2e2;
+      color: #991b1b;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .badge-retained {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.925rem;
+      margin-bottom: 0.4rem;
+      color: var(--primary);
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #fff;
+      color: var(--text);
+      transition: border-color 0.15s ease;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--danger);
+      color: #fff;
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.85rem 1.75rem;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease;
+      width: 100%;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: #b91c1c;
+    }
+
+    .btn-secondary {
+      background: #475569;
+      margin-top: 0.75rem;
+    }
+
+    .btn-secondary:hover {
+      background: #334155;
+    }
+
+    .notice-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 6px;
+      padding: 1rem;
+      margin: 1.25rem 0;
+      font-size: 0.9rem;
+      color: #92400e;
+    }
+
+    .support-footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    .support-footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .support-footer a:hover {
+      text-decoration: underline;
+    }
+
+    .success-message {
+      display: none;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="https://brandpeoples.com/" class="brand-logo">
+      <span>BRAND PEOPLES</span>
+      <span class="brand-badge">Official Portal</span>
+    </a>
+    <a href="https://brandpeoples.com/privacy-policy" style="color: #cbd5e1; text-decoration: none; font-size: 0.9rem;">Privacy Policy</a>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h1>Account & Data Deletion Request</h1>
+      <p class="lead">
+        This page allows users of the <strong>Brand Peoples</strong> mobile application and website to submit an official request to permanently delete their account and associated personal data, in compliance with Google Play Developer Policies and data protection standards.
+      </p>
+
+      <div class="app-info-box">
+        <p><strong>Application:</strong> Brand Peoples</p>
+        <p><strong>Package Name:</strong> com.bp.brandpeoples_mobile</p>
+        <p><strong>Developer:</strong> forbrandpeoples Team</p>
+        <p><strong>Platform:</strong> Android (Google Play Store) & Web Portal</p>
+      </div>
+
+      <h2>How Account Deletion Works</h2>
+      <p>
+        You have the right to request the permanent deletion of your account and all associated personal information. You do not need to have the mobile app installed to request deletion; you can submit your request directly using the form below or by contacting our data protection support team.
+      </p>
+
+      <h2>Online Deletion Request Form</h2>
+      <p style="font-size: 0.925rem; color: var(--muted); margin-bottom: 1.25rem;">
+        Fill in your registered credentials. Once submitted, our team will verify ownership and process the deletion within <strong>30 days</strong>.
+      </p>
+
+      <form id="deletionForm" onsubmit="handleDeletionSubmit(event)">
+        <div class="form-group">
+          <label for="phoneNumber">Registered Mobile Number (with Country Code) *</label>
+          <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="e.g. +91 9876543210" required>
+        </div>
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Your Name as shown in app">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Registered Email Address (if applicable)</label>
+          <input type="email" id="email" name="email" placeholder="e.g. name@example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="reason">Reason for Deletion (Optional)</label>
+          <select id="reason" name="reason">
+            <option value="No longer using the app">No longer using the app</option>
+            <option value="Privacy concerns">Privacy concerns</option>
+            <option value="Created duplicate account">Created duplicate account</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="notice-box">
+          ⚠️ <strong>Notice:</strong> Account deletion is permanent. Once completed, you will lose access to your order tracking, custom apparel design drafts, saved addresses, and profile records.
+        </div>
+
+        <button type="submit" class="btn">Submit Account Deletion Request</button>
+      </form>
+
+      <div id="successMessage" class="success-message">
+        <h3 style="margin-bottom: 0.5rem;">Request Initiated Successfully</h3>
+        <p style="margin-bottom: 1rem;">
+          Your account deletion request has been recorded. To verify account ownership, please click the button below to confirm via email, or contact us via WhatsApp:
+        </p>
+        <a id="emailConfirmBtn" href="#" class="btn" style="background: #2563eb; display: inline-block; width: auto; padding: 0.65rem 1.25rem;">Confirm Request via Email</a>
+      </div>
+
+      <h2>Data Deletion & Retention Specifics</h2>
+      <p>
+        Under Google Play User Data policies, developers must clearly specify what user data is deleted and what data must be retained:
+      </p>
+
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data Category</th>
+            <th>Data Elements</th>
+            <th>Action Taken</th>
+            <th>Retention Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>User Profile</strong></td>
+            <td>Name, Mobile Number, Email, Profile Avatar</td>
+            <td><span class="badge-deleted">Permanently Deleted</span></td>
+            <td>Purged within 30 days</td>
+          </tr>
+          <tr>
+            <td><strong>Authentication & Device</strong></td>
+            <td>Session tokens, OTP records, FCM push tokens</td>
+            <td><span class="badge-deleted">Permanently Deleted</span></td>
+            <td>Purged immediately upon processing</td>
+          </tr>
+          <tr>
+            <td><strong>Saved Addresses</strong></td>
+            <td>Shipping, Billing addresses, Pincodes</td>
+            <td><span class="badge-deleted">Permanently Deleted</span></td>
+            <td>Purged within 30 days</td>
+          </tr>
+          <tr>
+            <td><strong>Designs & Studio Data</strong></td>
+            <td>Custom t-shirt drafts, uploaded graphics, mockups</td>
+            <td><span class="badge-deleted">Permanently Deleted</span></td>
+            <td>Purged within 30 days</td>
+          </tr>
+          <tr>
+            <td><strong>Cart & Wishlist</strong></td>
+            <td>Active cart items, wishlist records</td>
+            <td><span class="badge-deleted">Permanently Deleted</span></td>
+            <td>Purged within 30 days</td>
+          </tr>
+          <tr>
+            <td><strong>Financial & Invoices</strong></td>
+            <td>Past order transaction IDs, GST invoices, payment records</td>
+            <td><span class="badge-retained">Legally Retained</span></td>
+            <td>Retained for statutory tax & audit obligations (up to 7 years under Indian tax regulations)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Alternative Methods to Request Deletion</h2>
+      <p>If you prefer not to use the web form, you can submit your request through any of the following channels:</p>
+      <ul>
+        <li>
+          <strong>Direct Email:</strong> Send an email to <a href="mailto:hello@brandpeoples.com?subject=Account%20Deletion%20Request%20-%20Brand%20Peoples%20App">hello@brandpeoples.com</a> with the subject line <em>"Account Deletion Request - Brand Peoples App"</em> including your registered mobile number.
+        </li>
+        <li>
+          <strong>WhatsApp Support:</strong> Message our official support desk at <a href="https://wa.me/919629986444" target="_blank">+91 96299 86444</a> with your registered mobile number and deletion request.
+        </li>
+        <li>
+          <strong>In-App Deletion:</strong> If you have the mobile app installed, navigate to <em>Profile / Settings &rarr; Privacy & Security &rarr; Delete Account</em>.
+        </li>
+      </ul>
+
+      <h2>Revocation & Grace Period</h2>
+      <p>
+        If you change your mind, you may cancel your deletion request within <strong>7 days</strong> of submission by contacting <a href="mailto:hello@brandpeoples.com">hello@brandpeoples.com</a> from your registered contact details.
+      </p>
+    </div>
+
+    <div class="support-footer">
+      <p>&copy; 2026 Brand Peoples (forbrandpeoples Team). All rights reserved.</p>
+      <p style="margin-top: 0.5rem;">
+        <a href="https://brandpeoples.com/">Home</a> &bull;
+        <a href="https://brandpeoples.com/privacy-policy">Privacy Policy</a> &bull;
+        <a href="mailto:hello@brandpeoples.com">Contact Support</a>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    function handleDeletionSubmit(event) {
+      event.preventDefault();
+      var phone = document.getElementById('phoneNumber').value.trim();
+      var name = document.getElementById('fullName').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var reason = document.getElementById('reason').value;
+
+      var subject = encodeURIComponent("Account Deletion Request - Brand Peoples App");
+      var body = encodeURIComponent(
+        "Hello Brand Peoples Support,\n\n" +
+        "I request the permanent deletion of my account and associated data for Brand Peoples.\n\n" +
+        "Registered Phone: " + phone + "\n" +
+        "Full Name: " + name + "\n" +
+        "Registered Email: " + email + "\n" +
+        "Reason: " + reason + "\n\n" +
+        "Thank you."
+      );
+
+      var mailtoUrl = "mailto:hello@brandpeoples.com?subject=" + subject + "&body=" + body;
+
+      document.getElementById('emailConfirmBtn').setAttribute('href', mailtoUrl);
+      document.getElementById('deletionForm').style.display = 'none';
+      document.getElementById('successMessage').style.display = 'block';
+
+      // Automatically launch mail client after 1 second
+      setTimeout(function() {
+        window.location.href = mailtoUrl;
+      }, 800);
+    }
+  </script>
+</body>
+</html>
